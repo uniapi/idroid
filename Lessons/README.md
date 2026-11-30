@@ -34,12 +34,14 @@
 	* [Challenge 1: Minimal Stateless HTTP Info Host (Single Text Page Server)](./Web/CHALLENGE_web_easy.md)
 	* [Challenge 2: Dynamic REST Router & POST Payload Parser (Remote View Controller)](./Web/CHALLENGE_web_advanced.md)
 	* [Challenge 3: Cryptographic Self-Signed Embedded HTTPS Server Engine (Secure Local Host)](./Web/CHALLENGE_web_master.md)
-
 - 📦 [MQTT](./MQTT)
 	* [Challenge 1: Manual Binary Packet Assembler & Handshake Node (Single Packet Connection)](./MQTT/CHALLENGE_mqtt_easy.md)
 	* [Challenge 2: Persistent Pub/Sub Lifecycle & Heartbeat Service (Persistent Foreground Service)](./MQTT/CHALLENGE_mqtt_advanced.md)
-
 - 🖼️  [Android Bitmaps](./Bitmap)
 	* [Challenge 1: Memory-Safe Image Downsampler & Metadata Inspector](./Bitmap/CHALLENGE_bitmap_easy.md)
 	* [Challenge 2: Asynchronous Thumbnail Gallery & `LruCache` Engine](./Bitmap/CHALLENGE_bitmap_advanced.md)
 	* [Challenge 3: Procedural Pixel Matrix & Filter Studio](./Bitmap/CHALLENGE_bitmap_master.md)
+- 🎨 [Android Canvas](./Canvas)
+	* [Challenge 1: Procedural Vector Composition & `Paint` Lab](./Canvas/CHALLENGE_canvas_easy.md)
+	* [Challenge 2: Coordinate Space & `Matrix` Transformation Engine](./Canvas/CHALLENGE_canvas_advanced.md)
+	* [Challenge 3: Multi-Layer Shader, Porter-Duff Compositing & `ColorFilter` Studio](./Canvas/CHALLENGE_canvas_master.md)
